@@ -1,0 +1,47 @@
+---
+title: "Sứ mệnh và định vị"
+description: "AcLab+ là gì, từ đâu, và đi về đâu."
+toc: true
+---
+
+## AcLab+ là gì
+
+AcLab+ là một phòng thí nghiệm khoa học xã hội tinh gọn, tập trung vào kinh tế học thực nghiệm, đánh giá tác động chính sách, và các vấn đề thương mại — đầu tư quốc tế trong bối cảnh phát triển của Việt Nam và khu vực Đông Nam Á. Lab vận hành theo mô hình một nhóm cốt lõi nhỏ, làm việc thông qua các dự án nghiên cứu cụ thể, có đầu ra rõ ràng.
+
+## Định vị chiến lược
+
+Trong bức tranh các viện và trung tâm nghiên cứu kinh tế tại Việt Nam, AcLab+ tự xác định ba điểm khác biệt cốt lõi:
+
+**(1) Định hướng thực nghiệm.** AcLab+ ưu tiên các câu hỏi nghiên cứu có thể trả lời bằng dữ liệu và phương pháp định lượng nghiêm cẩn (kinh tế lượng ứng dụng, đánh giá tác động chính sách, làm việc với dữ liệu vi mô), thay vì các nghiên cứu mô tả hoặc đề xuất chính sách thiếu căn cứ thực nghiệm.
+
+**(2) Trọng tâm địa phương, chuẩn quốc tế.** Các nghiên cứu của lab tập trung vào các vấn đề Việt Nam và khu vực, nhưng được thực hiện theo chuẩn phương pháp và xuất bản của cộng đồng kinh tế học quốc tế.
+
+**(3) Quy mô tinh gọn, văn hóa cộng tác.** Lab vận hành theo nguyên tắc một nhóm nhỏ với năng lực chuyên môn và khả năng tự đào tạo tốt có thể tạo ra đầu ra học thuật có ý nghĩa.
+
+## Ba mảng nghiên cứu cốt lõi
+
+Hoạt động học thuật của AcLab+ được tổ chức quanh ba mảng chuyên môn có liên quan chặt chẽ:
+
+1. **Kinh tế phát triển và đánh giá tác động chính sách** — các nghiên cứu sử dụng phương pháp thực nghiệm để đánh giá hiệu quả của các can thiệp chính sách trong lĩnh vực giáo dục, y tế, lao động, và phát triển nông thôn ở Việt Nam.
+
+2. **Thương mại và đầu tư quốc tế** — các nghiên cứu về tác động của các hiệp định thương mại, biện pháp phi thuế quan, và đầu tư trực tiếp nước ngoài đối với doanh nghiệp và người lao động Việt Nam.
+
+3. **Kinh tế công và quản trị công** — các nghiên cứu về chi tiêu công, thuế, và quản trị địa phương trong tiến trình cải cách hành chính.
+
+Chi tiết về các nhóm nghiên cứu được trình bày tại [Lĩnh vực nghiên cứu](../research/themes.qmd).
+
+## Bốn nhóm hoạt động
+
+AcLab+ triển khai bốn nhóm hoạt động học thuật, mỗi nhóm gắn với các thành viên và đối tác cụ thể:
+
+**Đào tạo nghiên cứu.** Chuỗi seminar phương pháp định kỳ (kinh tế lượng ứng dụng, đánh giá tác động, làm việc với dữ liệu vi mô), reading group, và workshop kỹ năng học thuật.
+
+**Tổ chức nghiên cứu.** Triển khai các dự án nghiên cứu của lab, từ giai đoạn thiết kế đề cương đến xuất bản trong Working Paper Series và các tạp chí học thuật.
+
+**Tư vấn và hỗ trợ nghiên cứu.** Đồng hành với nghiên cứu viên trẻ, cựu sinh viên, và các nghiên cứu sinh trong quá trình phát triển nghề nghiệp nghiên cứu.
+
+**Kết nối học thuật.** Xây dựng và duy trì mạng lưới hợp tác với các nhà nghiên cứu trong nước và trong khu vực, bao gồm các đối tác tại các đại học, viện nghiên cứu, và tổ chức chính sách.
+
+## Quan hệ thể chế
+
+AcLab+ là một **sáng kiến độc lập** do các giảng viên và nghiên cứu viên thuộc Trường Đại học Ngoại thương đồng sáng lập. Lab không phải là một đơn vị chính thức của Trường, nhưng có quan hệ học thuật chặt chẽ thông qua các thành viên cốt lõi. Chi tiết về tính chất quan hệ thể chế được trình bày tại [Quan hệ với FTU](ftu.qmd).

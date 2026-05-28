@@ -1,0 +1,74 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "AcLab+"
+  description: "Phòng thí nghiệm kinh tế thực nghiệm về phát triển, thương mại và chính sách công"
+  site-url: https://aclab.plus
+  favicon: images/favicon.svg
+
+  navbar:
+    background: light
+    pinned: true
+    logo: images/logo.svg
+    left:
+      - href: index.qmd
+        text: Trang chủ
+      - text: Giới thiệu
+        menu:
+          - href: about/index.qmd
+            text: Sứ mệnh và định vị
+          - href: about/ftu.qmd
+            text: Quan hệ với FTU
+      - href: people/index.qmd
+        text: Thành viên
+      - text: Nghiên cứu
+        menu:
+          - href: research/index.qmd
+            text: Tổng quan
+          - href: research/themes.qmd
+            text: Lĩnh vực nghiên cứu
+          - href: research/working-papers.qmd
+            text: Working Paper Series
+          - href: research/publications.qmd
+            text: Ấn phẩm
+      - href: news/index.qmd
+        text: Tin tức
+      - href: join.qmd
+        text: Tham gia
+      - href: contact.qmd
+        text: Liên hệ
+    right:
+      - icon: github
+        href: https://github.com/aclab-plus
+        aria-label: GitHub
+
+  page-footer:
+    background: light
+    left: |
+      © 2026 AcLab+ — Phòng thí nghiệm kinh tế thực nghiệm về phát triển, thương mại và chính sách công.
+
+      Sáng kiến độc lập do giảng viên và nghiên cứu viên thuộc Trường Đại học Ngoại thương đồng sáng lập.
+    right: |
+      [info@aclab.plus](mailto:info@aclab.plus)
+
+      [LinkedIn](https://www.linkedin.com/) · [GitHub](https://github.com/aclab-plus)
+
+format:
+  html:
+    theme:
+      - cosmo
+      - styles.css
+    toc: false
+    code-copy: true
+    code-overflow: wrap
+    link-external-newwindow: true
+    link-external-icon: false
+    lang: vi
+    fontsize: 1rem
+    mainfont: "Inter, system-ui, sans-serif"
+    monofont: "JetBrains Mono, monospace"
+
+execute:
+  freeze: auto

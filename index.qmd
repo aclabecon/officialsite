@@ -1,0 +1,60 @@
+---
+title: ""
+page-layout: full
+toc: false
+listing:
+  - id: latest-news
+    contents: news/posts
+    type: default
+    sort: "date desc"
+    max-items: 3
+    fields: [date, title, description]
+    date-format: "DD/MM/YYYY"
+---
+
+::: {.hero-block}
+
+# AcLab+
+
+## Phòng thí nghiệm kinh tế thực nghiệm về phát triển, thương mại và chính sách công — Việt Nam và Đông Nam Á
+
+AcLab+ là một sáng kiến nghiên cứu độc lập do các giảng viên và nghiên cứu viên thuộc Trường Đại học Ngoại thương đồng sáng lập. Lab vận hành các dự án nghiên cứu thực nghiệm, chuỗi seminar phương pháp định kỳ, và một series working paper được bình duyệt nội bộ. Chúng tôi hợp tác với các nhà nghiên cứu trong nước và đối tác khu vực để tạo ra bằng chứng học thuật cho các vấn đề phát triển và chính sách của Việt Nam.
+
+:::
+
+## Ba hướng tiếp cận AcLab+
+
+::: {.three-doorways}
+
+::: {.doorway}
+### Dành cho nhà nghiên cứu
+
+Xem Working Paper Series, các dự án đang triển khai và các seminar phương pháp gần nhất.
+
+[Vào mục Nghiên cứu →](research/index.qmd){.doorway-link}
+:::
+
+::: {.doorway}
+### Dành cho sinh viên và ứng viên trẻ
+
+Tham gia lab với vai trò Research Assistant hoặc Affiliate Fellow; tiếp cận các seminar và workshop về phương pháp nghiên cứu.
+
+[Tham gia AcLab+ →](join.qmd){.doorway-link}
+:::
+
+::: {.doorway}
+### Dành cho đối tác
+
+Tìm hiểu định hướng nghiên cứu, các nhóm chuyên môn và cơ hội hợp tác.
+
+[Giới thiệu AcLab+ →](about/index.qmd){.doorway-link}
+:::
+
+:::
+
+## Tin tức gần đây
+
+:::{#latest-news}
+:::
+
+[Xem tất cả tin tức →](news/index.qmd){.read-more}

@@ -1,0 +1,23 @@
+# Quarto build output
+_site/
+.quarto/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Node modules (nếu có)
+node_modules/
+
+# Local environment files
+.env
+.env.local
+
+# Cache
+*.cache

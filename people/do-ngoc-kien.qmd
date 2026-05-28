@@ -1,0 +1,48 @@
+---
+title: "TS. Đỗ Ngọc Kiên"
+subtitle: "Đồng sáng lập · Trưởng Bộ môn Kinh tế và Quản lý, FTU"
+image: ../images/people/do-ngoc-kien.jpg
+image-alt: "TS. Đỗ Ngọc Kiên"
+order: 1
+about:
+  template: trestles
+  image-shape: rounded
+  image-width: 16em
+  links:
+    - icon: envelope
+      text: Email
+      href: mailto:kien.do@aclab.plus
+    - icon: globe
+      text: ORCID
+      href: https://orcid.org/0000-0000-0000-0000
+    - icon: book
+      text: Google Scholar
+      href: https://scholar.google.com/
+    - icon: file-pdf
+      text: CV
+      href: ../files/cv-do-ngoc-kien.pdf
+---
+
+## Tiểu sử
+
+TS. Đỗ Ngọc Kiên hiện là Trưởng Bộ môn Kinh tế và Quản lý, Trường Đại học Ngoại thương, đồng thời là đồng sáng lập của AcLab+. Ông nhận bằng Tiến sĩ Quản lý toàn cầu tại Đại học Meiji (Nhật Bản) và bằng Thạc sĩ Chính sách công, chuyên ngành Kinh tế công, tại Đại học Hitotsubashi (Nhật Bản).
+
+Nghiên cứu của TS. Kiên tập trung vào kinh tế học thực nghiệm và đánh giá tác động chính sách, với các chủ đề bao quát thương mại và đầu tư quốc tế, kinh tế phát triển và phân tích chính sách công. Trong hoạt động học thuật, ông kết nối các phương pháp định lượng với các vấn đề chính sách thực tiễn của Việt Nam trong tiến trình hội nhập khu vực và toàn cầu.
+
+## Lĩnh vực nghiên cứu
+
+Kinh tế học thực nghiệm; đánh giá tác động; phân tích chính sách công; thương mại quốc tế; đầu tư quốc tế; kinh tế phát triển.
+
+## Học vấn
+
+- Tiến sĩ Quản lý toàn cầu, Đại học Meiji (Nhật Bản).
+- Thạc sĩ Chính sách công, chuyên ngành Kinh tế công, Đại học Hitotsubashi (Nhật Bản).
+
+## Vai trò học thuật hiện tại
+
+- Trưởng Bộ môn Kinh tế và Quản lý, Trường Đại học Ngoại thương.
+- Đồng sáng lập, AcLab+.
+
+## Ấn phẩm chọn lọc
+
+*Danh sách ấn phẩm chọn lọc sẽ được cập nhật khi trang Ấn phẩm hoàn thiện.*

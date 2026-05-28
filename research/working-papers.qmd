@@ -1,0 +1,69 @@
+---
+title: "Working Paper Series"
+description: "Series working paper của AcLab+, bình duyệt nội bộ, chỉ mục RePEc và DOI Zenodo."
+toc: true
+---
+
+## Giới thiệu Series
+
+**AcLab+ Working Paper Series (ACLP WPS)** là chuỗi working paper học thuật của Phòng thí nghiệm AcLab+, phát hành định kỳ từ năm 2026. Mỗi working paper được bình duyệt nội bộ bởi hai bình duyệt viên trước khi phát hành, được gán DOI thông qua Zenodo (CERN), và được chỉ mục trong RePEc/IDEAS.
+
+### Quy ước về số hiệu
+
+Mỗi working paper được gán số hiệu liên tục theo định dạng:
+
+```
+ACLP WPS [Năm]/[Số thứ tự ba chữ số]
+```
+
+Ví dụ: ACLP WPS 2026/001, ACLP WPS 2026/002.
+
+### Giấy phép
+
+Tất cả working paper của series được phát hành theo giấy phép **Creative Commons Attribution 4.0 International (CC BY 4.0)**, cho phép sử dụng, tái phân phối và phái sinh với điều kiện ghi rõ nguồn.
+
+### Trích dẫn working paper
+
+Định dạng trích dẫn khuyến nghị (APA):
+
+> *Tác giả*. (*Năm*). *Tiêu đề working paper*. AcLab+ Working Paper Series, ACLP WPS [Số hiệu]. [DOI link].
+
+## Working papers gần nhất
+
+*Đang cập nhật. Working paper đầu tiên (ACLP WPS 2026/001) dự kiến phát hành trong quý III năm 2026.*
+
+## Hướng dẫn cho tác giả
+
+### Phạm vi nhận bài
+
+Series nhận working paper của các thành viên AcLab+ (đồng sáng lập, thành viên cốt lõi, affiliate fellow), và của các nghiên cứu viên cộng tác bên ngoài có đề tài phù hợp với một trong ba [Lĩnh vực nghiên cứu](themes.qmd) của lab.
+
+### Tiêu chí chấp nhận
+
+Working paper được nhận vào series khi đáp ứng các tiêu chí:
+
+1. **Có đóng góp học thuật rõ ràng** đối với một câu hỏi nghiên cứu cụ thể trong lĩnh vực của lab.
+2. **Có phương pháp nghiêm cẩn**, được trình bày minh bạch và đầy đủ.
+3. **Có tổng quan tài liệu thích đáng** và đặt nghiên cứu trong bối cảnh học thuật quốc tế.
+4. **Có chuẩn bị tốt về mặt văn bản**, không lỗi chính tả hay trích dẫn cơ bản.
+
+### Quy trình nộp bài
+
+1. Tác giả nộp bản nháp qua email [research@aclab.plus](mailto:research@aclab.plus), kèm:
+   - File PDF của working paper (chưa cần đúng template ACLP WPS).
+   - File source (LaTeX, Quarto, hoặc Word).
+   - File replication package (mã lập trình và dữ liệu, nếu có thể chia sẻ công khai).
+   - Cover letter ngắn giải thích đóng góp chính.
+2. Ban biên tập (do TS. Đỗ Ngọc Kiên điều phối) chỉ định hai bình duyệt viên trong vòng 2 tuần.
+3. Quá trình bình duyệt diễn ra trong 4–6 tuần. Kết quả: chấp nhận có sửa, sửa lớn, hoặc từ chối.
+4. Sau khi sửa, working paper được định dạng theo template ACLP WPS, gán số hiệu, đăng ký DOI qua Zenodo, và phát hành trên trang này.
+
+### Template
+
+Template chính thức cho working paper của series có sẵn ở các định dạng:
+
+- LaTeX template: [tải về](../files/template-aclp-wps.tex)
+- Quarto template: [tải về](../files/template-aclp-wps.qmd)
+- Word template: [tải về](../files/template-aclp-wps.docx)
+
+*Các template sẽ được cung cấp khi series chính thức phát hành working paper đầu tiên.*

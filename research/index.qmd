@@ -1,0 +1,71 @@
+---
+title: "Nghiên cứu"
+description: "Định hướng nghiên cứu và đầu ra học thuật của AcLab+."
+toc: true
+---
+
+Hoạt động nghiên cứu của AcLab+ được tổ chức theo ba mảng chuyên môn, với đầu ra học thuật bao gồm working paper, ấn phẩm trên các tạp chí học thuật và hội thảo, các báo cáo chính sách, và bộ dữ liệu/code tái lập (replication packages).
+
+## Các trang chính
+
+::: {.research-cards}
+
+::: {.research-card}
+### Lĩnh vực nghiên cứu
+
+Ba nhóm chuyên môn cốt lõi của lab cùng các câu hỏi nghiên cứu cụ thể.
+
+[Xem chi tiết →](themes.qmd)
+:::
+
+::: {.research-card}
+### Working Paper Series
+
+Series working paper của AcLab+, được bình duyệt nội bộ và phát hành định kỳ.
+
+[Xem Working Papers →](working-papers.qmd)
+:::
+
+::: {.research-card}
+### Ấn phẩm
+
+Danh mục đầy đủ các bài báo, bài hội thảo, working paper, và báo cáo của thành viên AcLab+.
+
+[Xem Ấn phẩm →](publications.qmd)
+:::
+
+:::
+
+## Triết lý nghiên cứu
+
+AcLab+ ưu tiên các câu hỏi nghiên cứu thỏa mãn ba tiêu chí:
+
+1. **Có ý nghĩa thực tiễn** đối với các vấn đề phát triển và chính sách của Việt Nam và khu vực Đông Nam Á.
+2. **Có thể trả lời được bằng dữ liệu** và phương pháp định lượng nghiêm cẩn.
+3. **Đóng góp vào cuộc trò chuyện học thuật quốc tế** trong lĩnh vực kinh tế phát triển, thương mại quốc tế, hoặc kinh tế công.
+
+Lab tránh các đề tài thuần lý thuyết không có thành phần thực nghiệm, các nghiên cứu mô tả thiếu lập luận nhân quả, và các tổng quan tài liệu không tạo ra tri thức mới.
+
+## Quy trình nội bộ
+
+Mỗi dự án nghiên cứu của AcLab+ tuân thủ quy trình chuẩn:
+
+**Giai đoạn 1 — Khởi tạo.** Tác giả trình bày đề cương tại seminar nội bộ. Lab thảo luận về câu hỏi nghiên cứu, khung lý thuyết, và phương pháp.
+
+**Giai đoạn 2 — Triển khai.** Tác giả thực hiện nghiên cứu, với hỗ trợ từ Research Assistant nếu cần. Tiến độ được báo cáo định kỳ tại reading group.
+
+**Giai đoạn 3 — Bình duyệt nội bộ.** Bản nháp được hai bình duyệt viên nội bộ (một thành viên cốt lõi và một affiliate) đánh giá theo các tiêu chí xuất bản học thuật quốc tế.
+
+**Giai đoạn 4 — Phát hành.** Sau khi sửa theo bình duyệt, working paper được đăng trong Working Paper Series, gán DOI qua Zenodo, và chỉ mục trong RePEc/IDEAS.
+
+**Giai đoạn 5 — Xuất bản.** Tác giả nộp working paper tới tạp chí học thuật phù hợp. AcLab+ hỗ trợ trong quá trình sửa theo bình duyệt của tạp chí.
+
+## Hợp tác và tài trợ
+
+AcLab+ chủ động tìm kiếm hợp tác nghiên cứu với:
+
+- Các nhà nghiên cứu cá nhân tại các đại học và viện nghiên cứu trong nước và quốc tế.
+- Các tổ chức nghiên cứu khu vực (ví dụ ADBI, EADN, J-PAL Southeast Asia).
+- Các cơ quan chính phủ và tổ chức quốc tế quan tâm tới nghiên cứu chính sách dựa trên bằng chứng.
+
+Liên hệ về hợp tác nghiên cứu vui lòng gửi tới [research@aclab.plus](mailto:research@aclab.plus).

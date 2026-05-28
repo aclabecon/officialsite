@@ -1,0 +1,54 @@
+---
+title: "Tham gia AcLab+"
+description: "Tuyển nghiên cứu viên trợ lý và nghiên cứu viên cộng tác cho năm học 2026–2027."
+toc: true
+---
+
+AcLab+ đang mở tuyển hai loại vị trí cho năm học 2026–2027. Lab phù hợp với sinh viên, học viên cao học, và người mới hoàn thành đại học có quan tâm sâu tới kinh tế thực nghiệm, đánh giá tác động chính sách, hoặc các vấn đề thương mại và đầu tư quốc tế của Việt Nam và khu vực.
+
+## Hai loại vị trí
+
+### Nghiên cứu viên trợ lý (Research Assistant)
+
+Tham gia các dự án nghiên cứu đang triển khai của lab dưới sự hướng dẫn của một thành viên cốt lõi. Công việc cụ thể bao gồm: thu thập và làm sạch dữ liệu; chạy mô hình kinh tế lượng; lược khảo tài liệu; soạn các phần phụ của báo cáo nghiên cứu.
+
+**Cam kết thời gian:** tối thiểu 8 giờ/tuần trong sáu tháng.
+
+### Nghiên cứu viên cộng tác (Affiliate Fellow)
+
+Dành cho học viên sau đại học hoặc người đã có kinh nghiệm nghiên cứu, có đề tài riêng phù hợp với định hướng của lab. Lab cung cấp môi trường thảo luận chuyên môn, cơ hội trình bày tại seminar, và hỗ trợ xuất bản trong Working Paper Series.
+
+**Cam kết thời gian:** không yêu cầu thời gian cố định.
+
+## Yêu cầu chung
+
+- Sinh viên năm cuối, cựu sinh viên, hoặc học viên sau đại học thuộc các ngành kinh tế học, kinh tế phát triển, kinh tế lượng, chính sách công, thương mại quốc tế, hoặc các ngành liên quan.
+- Nền tảng định lượng: đã học qua kinh tế lượng cơ sở; biết sử dụng ít nhất một trong Stata, R, hoặc Python.
+- Tiếng Anh đọc thành thạo (đủ để đọc bài tạp chí học thuật).
+- Khả năng làm việc độc lập và viết báo cáo có cấu trúc.
+
+## Hồ sơ ứng tuyển
+
+- Sơ yếu lý lịch (CV) tối đa 2 trang.
+- Bảng điểm (bản sao không công chứng).
+- Cover letter tối đa 500 chữ: nêu rõ vị trí ứng tuyển, một hoặc hai chủ đề trong định hướng của AcLab+ mà anh/chị quan tâm, và lý do quan tâm.
+- Một mẫu viết học thuật: tiểu luận môn học, khóa luận, đề cương nghiên cứu, hoặc bài tập lớn — tối đa 10 trang. Có thể bằng tiếng Việt hoặc tiếng Anh.
+
+## Quy trình và thời gian
+
+- **Hạn nộp hồ sơ:** *[điền ngày cụ thể trước khi public]*.
+- Xét hồ sơ trong vòng 2 tuần kể từ hạn nộp.
+- Ứng viên qua vòng hồ sơ sẽ được mời phỏng vấn ngắn 30 phút (trực tiếp hoặc trực tuyến).
+- Kết quả cuối cùng được thông báo trong vòng 2 tuần sau phỏng vấn.
+
+## Nộp hồ sơ và liên hệ
+
+Vui lòng nộp hồ sơ qua [Google Form ứng tuyển](https://docs.google.com/forms/). Mọi câu hỏi liên quan tới quy trình ứng tuyển vui lòng gửi tới [join@aclab.plus](mailto:join@aclab.plus).
+
+---
+
+::: {.callout-note}
+## Ghi chú
+
+AcLab+ không yêu cầu ứng viên đóng phí dưới bất kỳ hình thức nào trong toàn bộ quy trình ứng tuyển.
+:::

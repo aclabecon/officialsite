@@ -1,0 +1,30 @@
+---
+title: "Liên hệ"
+description: "Cách liên hệ với AcLab+ cho các mục đích khác nhau."
+toc: false
+---
+
+## Theo mục đích
+
+**Câu hỏi chung về AcLab+, báo chí, đề xuất hợp tác sơ bộ:**
+[info@aclab.plus](mailto:info@aclab.plus)
+
+**Hợp tác nghiên cứu, đề xuất working paper, replication packages:**
+[research@aclab.plus](mailto:research@aclab.plus)
+
+**Ứng tuyển và câu hỏi về tuyển dụng:**
+[join@aclab.plus](mailto:join@aclab.plus)
+
+**Liên hệ trực tiếp với Giám đốc lab (TS. Đỗ Ngọc Kiên):**
+[kien.do@aclab.plus](mailto:kien.do@aclab.plus)
+
+## Mạng lưới học thuật
+
+- **GitHub:** [github.com/aclab-plus](https://github.com/aclab-plus) — replication packages, mã nguồn mở của lab.
+- **Zenodo:** [zenodo.org/communities/aclab-plus](https://zenodo.org/) — DOI của working paper và replication data.
+- **RePEc/IDEAS:** *Đang đăng ký, dự kiến hoạt động từ quý III 2026.*
+- **LinkedIn:** *Đang chuẩn bị.*
+
+## Địa chỉ
+
+Vì AcLab+ là một sáng kiến độc lập không có văn phòng hành chính riêng, mọi trao đổi vui lòng qua kênh email ở trên. Các thành viên cốt lõi của lab hoạt động chủ yếu tại Trường Đại học Ngoại thương (cơ sở Hà Nội) và sẵn sàng gặp gỡ trực tiếp khi cần thiết, theo lịch hẹn trước.

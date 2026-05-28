@@ -1,0 +1,38 @@
+---
+title: "Thành viên"
+description: "Đội ngũ học thuật của AcLab+."
+toc: true
+listing:
+  - id: founders
+    contents: "*.qmd"
+    type: grid
+    grid-columns: 3
+    fields: [image, title, subtitle]
+    sort: "order"
+    image-height: "200px"
+---
+
+AcLab+ vận hành theo mô hình ba lớp: đồng sáng lập điều hành định hướng chung và các dự án lớn; thành viên cốt lõi chủ trì các nhóm chuyên môn và dự án nghiên cứu cụ thể; nghiên cứu viên cộng tác và trợ lý tham gia theo dự án hoặc theo nhiệm kỳ ngắn hạn.
+
+Toàn bộ thành viên hiện hoạt động cùng với hoặc thuộc Trường Đại học Ngoại thương và các đối tác nghiên cứu trong khu vực.
+
+## Đồng sáng lập
+
+:::{#founders}
+:::
+
+## Thành viên cốt lõi
+
+*Đang cập nhật. Anh chị thành viên cốt lõi sẽ được giới thiệu tại đây trong tuần tới.*
+
+## Nghiên cứu viên cộng tác và trợ lý
+
+*Đang cập nhật. Danh sách Affiliate Fellow và Research Assistant sẽ được giới thiệu tại đây sau đợt tuyển 2026–2027.*
+
+## Cố vấn chuyên môn
+
+*Đang cập nhật.*
+
+---
+
+Nếu anh chị quan tâm tới việc tham gia AcLab+, xem trang [Tham gia](../join.qmd) để biết thông tin về các vị trí đang mở tuyển.

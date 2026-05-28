@@ -1,0 +1,20 @@
+---
+title: "Tin tức"
+description: "Tin tức và cập nhật từ AcLab+."
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+  fields: [date, title, description, categories]
+  date-format: "DD/MM/YYYY"
+  feed: true
+page-layout: full
+title-block-banner: false
+---
+
+Trang này tổng hợp các thông báo, cập nhật và tin tức từ AcLab+: tuyển dụng, seminar, workshop, ấn phẩm mới, hợp tác mới, và các sự kiện học thuật khác.
+
+Để nhận tin tức trực tiếp qua email, đăng ký newsletter của AcLab+ qua [info@aclab.plus](mailto:info@aclab.plus) với tiêu đề "Đăng ký newsletter".

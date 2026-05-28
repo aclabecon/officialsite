@@ -1,0 +1,30 @@
+---
+title: "Ấn phẩm"
+description: "Danh mục đầy đủ các ấn phẩm học thuật của thành viên AcLab+."
+toc: true
+---
+
+Trang này tổng hợp các ấn phẩm học thuật của thành viên AcLab+, bao gồm bài tạp chí có bình duyệt, bài hội thảo, working paper, sách và chương sách, và các báo cáo chính sách. Danh mục được cập nhật khi có ấn phẩm mới.
+
+## 2026
+
+*Chưa có ấn phẩm trong năm 2026. Working paper đầu tiên của series ACLP WPS dự kiến phát hành trong quý III năm 2026.*
+
+## 2025 và trước đó
+
+*Đang cập nhật. Danh mục ấn phẩm trước năm 2026 của các thành viên cốt lõi sẽ được tổng hợp tại đây.*
+
+## Cách trích dẫn
+
+Khi trích dẫn các ấn phẩm của thành viên AcLab+, vui lòng sử dụng định dạng trích dẫn chuẩn của tạp chí hoặc series gốc. Đối với working paper của AcLab+ Working Paper Series, xem hướng dẫn trích dẫn tại [Working Paper Series](working-papers.qmd).
+
+## Replication packages
+
+AcLab+ khuyến khích các thành viên công khai mã lập trình và dữ liệu khi có thể. Replication package được lưu trữ trên tài khoản tổ chức của AcLab+ tại GitHub và Zenodo (DOI riêng cho mỗi package).
+
+- GitHub: [github.com/aclab-plus](https://github.com/aclab-plus)
+- Zenodo community: [zenodo.org/communities/aclab-plus](https://zenodo.org/)
+
+## Liên hệ về ấn phẩm
+
+Yêu cầu PDF của bất kỳ ấn phẩm nào không có link công khai, hoặc yêu cầu sử dụng ấn phẩm cho mục đích giảng dạy/nghiên cứu, vui lòng gửi tới [research@aclab.plus](mailto:research@aclab.plus).

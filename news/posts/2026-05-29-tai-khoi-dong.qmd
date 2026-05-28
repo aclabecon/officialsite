@@ -1,0 +1,29 @@
+---
+title: "AcLab+ tái khởi động — định hướng nghiên cứu mới cho giai đoạn 2026–2030"
+description: "Thông báo về việc tái khởi động AcLab+ với định hướng nghiên cứu được làm rõ và cấu trúc vận hành mới."
+date: "2026-05-29"
+author: "AcLab+"
+categories: [Thông báo, Tổ chức]
+image: "../../images/news/relaunch-2026.jpg"
+---
+
+Sau một giai đoạn tạm dừng các hoạt động công khai, AcLab+ chính thức tái khởi động vào năm 2026 với một định hướng nghiên cứu được làm rõ và một cấu trúc vận hành mới.
+
+AcLab+ là một phòng thí nghiệm kinh tế thực nghiệm tập trung vào ba mảng có liên quan chặt chẽ với nhau: kinh tế phát triển, thương mại và đầu tư quốc tế, và chính sách công, với trọng tâm về Việt Nam và khu vực Đông Nam Á. Lab là một sáng kiến độc lập do các giảng viên và nghiên cứu viên thuộc Trường Đại học Ngoại thương đồng sáng lập.
+
+## Bốn nhóm hoạt động trong sáu tháng tới
+
+Trong sáu tháng tới, AcLab+ sẽ triển khai bốn nhóm hoạt động chính:
+
+1. **Khởi động lại Working Paper Series** với số hiệu chuẩn quốc tế và quy trình bình duyệt nội bộ.
+2. **Tổ chức chuỗi seminar phương pháp** (kinh tế lượng ứng dụng, đánh giá tác động, làm việc với dữ liệu vi mô) định kỳ hằng tháng.
+3. **Tuyển bổ sung nghiên cứu viên trợ lý** (Research Assistant) và nghiên cứu viên cộng tác (Affiliate Fellow).
+4. **Củng cố trang web, hệ thống xuất bản nội bộ** và mạng lưới đối tác trong và ngoài nước.
+
+## Trang web đang trong quá trình hoàn thiện
+
+Trang web sẽ được cập nhật từng phần trong vài tuần tới. Một số trang ([Thành viên](../../people/index.qmd), [Lĩnh vực nghiên cứu](../../research/themes.qmd), [Working Paper Series](../../research/working-papers.qmd)) đang trong quá trình hoàn thiện. Chúng tôi cảm ơn sự kiên nhẫn của bạn đọc và mời cộng đồng quan tâm theo dõi các cập nhật tiếp theo, hoặc liên hệ trực tiếp với lab qua [info@aclab.plus](mailto:info@aclab.plus).
+
+---
+
+*AcLab+ — Tháng 5 năm 2026*
